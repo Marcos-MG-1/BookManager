@@ -1,7 +1,10 @@
 
+
 <?php
+
 $tituloPagina = $tituloPagina ?? 'BookManager';
 $paginaActiva = $paginaActiva ?? '';
+
 ?>
 
 <!DOCTYPE html>
@@ -13,7 +16,10 @@ $paginaActiva = $paginaActiva ?? '';
 
     <title><?= htmlspecialchars($tituloPagina) ?> | BookManager</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
 
     <style>
         body {
@@ -64,7 +70,7 @@ $paginaActiva = $paginaActiva ?? '';
             padding: 18px 25px;
             border-radius: 12px;
             margin-bottom: 30px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
         }
 
         @media (max-width: 768px) {
@@ -94,20 +100,20 @@ $paginaActiva = $paginaActiva ?? '';
             Menú principal
         </p>
 
-        <a href="/bookmanager/index.php"
-   class="<?= $paginaActiva === 'inicio' ? 'active' : '' ?>">
-    🏠 Inicio
-</a>
+        <a href="/index.php"
+           class="<?= $paginaActiva === 'inicio' ? 'active' : '' ?>">
+            🏠 Inicio
+        </a>
 
-<a href="/bookmanager/views/tiendas/index.php"
-   class="<?= $paginaActiva === 'tiendas' ? 'active' : '' ?>">
-    🏬 Tiendas
-</a>
+        <a href="/views/tiendas/index.php"
+           class="<?= $paginaActiva === 'tiendas' ? 'active' : '' ?>">
+            🏬 Tiendas
+        </a>
 
-<a href="/bookmanager/views/titulos/index.php"
-   class="<?= $paginaActiva === 'titulos' ? 'active' : '' ?>">
-    📖 Títulos
-</a>
+        <a href="/views/titulos/index.php"
+           class="<?= $paginaActiva === 'titulos' ? 'active' : '' ?>">
+            📖 Títulos
+        </a>
 
     </aside>
 
@@ -116,8 +122,13 @@ $paginaActiva = $paginaActiva ?? '';
         <div class="topbar d-flex justify-content-between align-items-center">
 
             <div>
-                <h5 class="mb-0 fw-bold"><?= htmlspecialchars($tituloPagina) ?></h5>
-                <small class="text-muted">Sistema de gestión de librería</small>
+                <h5 class="mb-0 fw-bold">
+                    <?= htmlspecialchars($tituloPagina) ?>
+                </h5>
+
+                <small class="text-muted">
+                    Sistema de gestión de librería
+                </small>
             </div>
 
             <span class="badge text-bg-primary">

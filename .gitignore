@@ -1,6 +1,4 @@
-
-# Archivos de configuración con credenciales
 /config/database.php
-
-# Archivos de prueba
+/config/database.local.php
 /prueba.php
+/prueba_remota.php

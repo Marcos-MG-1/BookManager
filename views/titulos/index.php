@@ -24,7 +24,7 @@ require_once __DIR__ . '/../../includes/header.php';
         </p>
     </div>
 
-    <a href="/bookmanager/views/titulos/crear.php" class="btn btn-primary">
+    <a href="/views/titulos/crear.php" class="btn btn-primary">
         + Nuevo título
     </a>
 
@@ -112,12 +112,12 @@ require_once __DIR__ . '/../../includes/header.php';
                                 <td>
                                     <div class="d-flex gap-2">
 
-                                        <a href="/bookmanager/views/titulos/editar.php?id=<?= urlencode($fila['id_titulo']) ?>"
+                                        <a href="/views/titulos/editar.php?id=<?= urlencode($fila['id_titulo']) ?>"
                                            class="btn btn-sm btn-warning">
                                             Editar
                                         </a>
 
-                                        <a href="/bookmanager/views/titulos/eliminar.php?id=<?= urlencode($fila['id_titulo']) ?>"
+                                        <a href="/views/titulos/eliminar.php?id=<?= urlencode($fila['id_titulo']) ?>"
                                            class="btn btn-sm btn-danger">
                                             Eliminar
                                         </a>
