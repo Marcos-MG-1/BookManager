@@ -1,0 +1,6 @@
+
+# Archivos de configuración con credenciales
+/config/database.php
+
+# Archivos de prueba
+/prueba.php
